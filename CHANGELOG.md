@@ -3,6 +3,8 @@
 ## 4.1.1 (27/12/2026)
 
 - **Retrospectiva 2026:** entram o total de repositórios públicos (52) e as versões do IA_Jarvis entre novembro e dezembro (167), recontados no GitHub.
+- **Como contei os repositórios:** todos os públicos da conta, com os 2 forks e os arquivados, pelo total do perfil e pela lista completa da API. A busca `user:PatrickCaramico` dá outro número porque deixa forks de fora e muda conforme a conta que pesquisa.
+- **Como contei as versões do IA_Jarvis:** cada título de nível 2 do CHANGELOG dele com número de versão e data de novembro (161) ou dezembro (6). Dos 172 títulos, ficam fora a 4.0 (sem data), a 4.1, a 4.2 e a 4.2.2 (outubro) e um título só com a data, sem número.
 
 ## 4.1.0 (27/12/2026)
 
