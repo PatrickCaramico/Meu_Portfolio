@@ -11,7 +11,8 @@
       "valor": 52,
       "rotulo": "repositórios públicos",
       "detalhe": "O total no GitHub, somando todos os anos.",
-      "fonte": "API do GitHub em 27/12/2026: public_repos de PatrickCaramico."
+      "fonte": "API do GitHub em 27/12/2026: public_repos de PatrickCaramico.",
+      "metodo": "Todo repositório público da conta, de qualquer ano, com forks (2) e arquivados. O total do perfil (public_repos) e a lista completa da API (users/PatrickCaramico/repos) dão 52. A busca user:PatrickCaramico não serve para este total: ela deixa forks de fora, pode não ter indexado todos e muda conforme a conta que pesquisa."
     },
     {
       "id": "ativos",
@@ -54,7 +55,8 @@
   "outraRegua": {
     "titulo": "O IA_Jarvis fica fora das 22",
     "texto": "Ele não usa tags: cada versão entra no CHANGELOG do projeto. Foram 167 entre novembro e dezembro, até a 9.6.7 em 27/12/2026, com pull requests aceitos até o #278. São réguas diferentes, por isso não somo uma na outra.",
-    "fonte": "PatrickCaramico/IA_Jarvis em 27/12/2026: títulos numerados do CHANGELOG.md com data de novembro (161) e dezembro (6) de 2026, e pull requests aceitos."
+    "fonte": "PatrickCaramico/IA_Jarvis em 27/12/2026: títulos numerados do CHANGELOG.md com data de novembro (161) e dezembro (6) de 2026, e pull requests aceitos.",
+    "metodo": "Conta como versão cada título de nível 2 do CHANGELOG.md com número de versão e data de novembro ou dezembro de 2026: 161 + 6 = 167, da 4.3 à 9.6.7, sem repetição. O arquivo tem 172 títulos de nível 2; os 5 que não entram são a 4.0 (sem data), a 4.1, a 4.2 e a 4.2.2 (outubro) e \"10 de novembro de 2026\" (sem número)."
   },
 
   "linhaDoTempo": [

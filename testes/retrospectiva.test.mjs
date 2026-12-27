@@ -13,6 +13,11 @@ test('números: os valores conferidos, cada um com a sua fonte', () => {
   for (const x of n) assert.ok(x.fonte.includes('27/12/2026'), x.id);
 });
 
+test('números recontados: repositórios e versões do IA_Jarvis trazem o método da contagem', () => {
+  assert.match(dados.numeros.find((n) => n.id === 'repositorios').metodo, /dão 52\./);
+  assert.match(dados.outraRegua.metodo, /161 \+ 6 = 167/);
+});
+
 test('números: um total que não fecha com as parcelas é recusado', () => {
   assert.throws(() => montarNumeros(copia((d) => { d.versoesMarcadas[0].quantidade = 2; })), /somam 23/);
 });
