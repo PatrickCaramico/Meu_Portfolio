@@ -24,10 +24,13 @@
   --border-strong: #2f3a4a;
   --text: #e6eaf0;
   --text-muted: #9aa4b2;
-  --accent: #2dd4bf;          /* verde-água: "status OK" de terminal */
-  --accent-strong: #5eead4;
-  --accent-soft: rgba(45, 212, 191, 0.12);
-  --on-accent: #04201c;       /* texto sobre o botão de destaque (contraste ~10:1) */
+  --accent: #3ee6f0;          /* ciano: links, botões e foco */
+  --accent-strong: #8af3f9;
+  --accent-soft: rgba(62, 230, 240, 0.12);
+  --accent-2: #c08bff;        /* roxo: detalhe, nunca a única pista */
+  --on-accent: #04202a;       /* texto sobre o botão de destaque */
+  --marca: #12aabb;           /* marcas de gráfico: mais fechadas que o texto */
+  --marca-2: #a272f5;
   --shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.7);
 
   /* Tipografia */
@@ -51,25 +54,7 @@
   color-scheme: dark;
 }
 
-/* Tema claro: aplicado pelo sistema operacional OU pela escolha do usuário */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme='dark']) {
-    --bg: #f7f8fa;
-    --bg-alt: #eef1f5;
-    --surface: #ffffff;
-    --surface-2: #f3f5f8;
-    --border: #e1e6ed;
-    --border-strong: #c9d1dc;
-    --text: #0f172a;
-    --text-muted: #4b5563;
-    --accent: #0f766e;
-    --accent-strong: #115e59;
-    --accent-soft: rgba(15, 118, 110, 0.1);
-    --on-accent: #ffffff;
-    --shadow: 0 20px 40px -28px rgba(15, 23, 42, 0.35);
-    color-scheme: light;
-  }
-}
+/* Tema claro. Quem decide é assets/js/tema.js: escolha de quem visita ou a do sistema. */
 :root[data-theme='light'] {
   --bg: #f7f8fa;
   --bg-alt: #eef1f5;
@@ -79,10 +64,13 @@
   --border-strong: #c9d1dc;
   --text: #0f172a;
   --text-muted: #4b5563;
-  --accent: #0f766e;
-  --accent-strong: #115e59;
-  --accent-soft: rgba(15, 118, 110, 0.1);
+  --accent: #0e7490;
+  --accent-strong: #155e75;
+  --accent-soft: rgba(14, 116, 144, 0.1);
+  --accent-2: #7c3aed;
   --on-accent: #ffffff;
+  --marca: #0891a8;
+  --marca-2: #8a55e0;
   --shadow: 0 20px 40px -28px rgba(15, 23, 42, 0.35);
   color-scheme: light;
 }
@@ -270,7 +258,11 @@ strong { color: var(--text); font-weight: 600; }
   font-weight: 500;
   background: var(--surface);
   border: 1px solid var(--border-strong);
-  box-shadow: inset 0 -3px 0 var(--accent);
+  background-image: linear-gradient(90deg, var(--marca), var(--marca-2));
+  background-size: 100% 3px;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  overflow: hidden;
 }
 .nav__logo-text { /* escondido só visualmente no celular: leitores de tela continuam lendo */
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
@@ -278,14 +270,11 @@ strong { color: var(--text); font-weight: 600; }
 
 .nav__actions { display: flex; align-items: center; gap: 0.35rem; }
 
-/* Ícones sol/lua: mostra o que representa a ação (ir para o outro tema) */
-#theme-toggle .icon--moon { display: none; }
-:root[data-theme='light'] #theme-toggle .icon--sun { display: none; }
-:root[data-theme='light'] #theme-toggle .icon--moon { display: block; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme='dark']) #theme-toggle .icon--sun { display: none; }
-  :root:not([data-theme='dark']) #theme-toggle .icon--moon { display: block; }
-}
+/* O ícone mostra o tema escolhido: lua, sol ou o do sistema */
+#theme-toggle .icon { display: none; }
+[data-escolha='escuro'] #theme-toggle .icon--moon,
+[data-escolha='claro'] #theme-toggle .icon--sun,
+[data-escolha='sistema'] #theme-toggle .icon--sistema { display: block; }
 
 /* Menu mobile: painel que desce abaixo do header */
 .nav__toggle .icon--close { display: none; }
@@ -368,7 +357,8 @@ strong { color: var(--text); font-weight: 600; }
   box-shadow: var(--shadow);
   overflow: hidden;
   background:
-    radial-gradient(60% 55% at 50% 30%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 70%),
+    radial-gradient(60% 55% at 38% 30%, color-mix(in srgb, var(--accent) 32%, transparent), transparent 70%),
+    radial-gradient(60% 55% at 72% 62%, color-mix(in srgb, var(--accent-2) 30%, transparent), transparent 70%),
     linear-gradient(160deg, var(--surface-2), var(--surface));
 }
 /* anéis concêntricos + grade sutil atrás do retrato */
@@ -463,6 +453,8 @@ strong { color: var(--text); font-weight: 600; }
 
 /* =============== RODAPÉ =============== */
 .footer { text-align: center; padding-block: 2rem; border-top: 1px solid var(--border); font-size: var(--fs-small); color: var(--text-muted); }
+.versao { text-decoration: underline; text-underline-offset: 3px; }
+.versao:hover { color: var(--accent); }
 /* =============== 6. ANIMAÇÕES =============== */
 /* Entrada ao rolar: só esconde se o JS existe E o usuário aceita movimento.
    Sem JS, ou com "reduzir movimento" ligado, o conteúdo aparece normalmente. */

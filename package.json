@@ -1,0 +1,12 @@
+{
+  "name": "meu-portfolio",
+  "version": "4.1.0",
+  "description": "Portfólio de Patrick Souza em HTML, CSS e JavaScript puro",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:PatrickCaramico/Meu_Portfolio",
+  "scripts": {
+    "test": "node --test \"testes/*.test.mjs\""
+  }
+}

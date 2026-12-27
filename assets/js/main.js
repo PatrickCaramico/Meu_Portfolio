@@ -1,6 +1,6 @@
 /* =====================================================================
    PORTFÓLIO — Patrick Souza · interações (JavaScript puro, sem libs)
-   1. Tema claro/escuro (com persistência)
+   1. Tema escuro, claro ou do sistema (com persistência)
    2. Menu mobile acessível
    3. Header com borda ao rolar
    4. Link ativo conforme a seção visível
@@ -15,28 +15,30 @@
   const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
   /* ---------- 1. TEMA ----------
-     O tema inicial já foi aplicado por um script inline no <head>
-     (evita "piscar"). Aqui só tratamos o clique no botão. */
+     O tema já foi aplicado por tema.js, no <head>. Aqui só tratamos o
+     botão, que passa por escuro, claro e o do sistema. */
   const themeBtn = $('#theme-toggle');
-  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  const semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const NOMES = { escuro: 'escuro', claro: 'claro', sistema: 'do sistema' };
 
-  const currentTheme = () =>
-    root.getAttribute('data-theme') || (systemDark.matches ? 'dark' : 'light');
-
+  const proximoTema = () => {
+    const { opcoes, escolha } = window.tema;
+    return opcoes[(opcoes.indexOf(escolha) + 1) % opcoes.length];
+  };
   const updateThemeLabel = () => {
-    const next = currentTheme() === 'dark' ? 'claro' : 'escuro';
-    themeBtn?.setAttribute('aria-label', `Ativar tema ${next}`);
+    const texto = `Tema ${NOMES[window.tema.escolha]}. Mudar para o ${NOMES[proximoTema()]}`;
+    themeBtn.setAttribute('aria-label', texto);
+    themeBtn.title = texto;
   };
 
-  themeBtn?.addEventListener('click', () => {
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+  themeBtn.addEventListener('click', () => {
     const apply = () => {
-      root.setAttribute('data-theme', next);
+      window.tema.escolher(proximoTema());
       updateThemeLabel();
     };
-    // Transição suave nativa quando o navegador suporta View Transitions
-    document.startViewTransition ? document.startViewTransition(apply) : apply();
-    try { localStorage.setItem('theme', next); } catch (e) { /* modo privado */ }
+    // Transição suave nativa, só onde existe e para quem aceita movimento
+    if (document.startViewTransition && !semMovimento.matches) document.startViewTransition(apply);
+    else apply();
   });
   updateThemeLabel();
 
@@ -73,7 +75,7 @@
 
   /* ---------- 4. LINK ATIVO ----------
      Observa as seções e marca no menu a que está no meio da tela. */
-  const links = new Map($$('.nav__link').map((a) => [a.hash.slice(1), a]));
+  const links = new Map($$('.nav__link[href^="#"]').map((a) => [a.hash.slice(1), a]));
   const sectionObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
