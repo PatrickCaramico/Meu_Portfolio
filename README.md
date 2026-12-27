@@ -20,7 +20,9 @@ Depois abra <http://localhost:8000>.
 | --- | --- |
 | Textos, projetos e links | `index.html` |
 | Cores, fontes e layout | `assets/css/style.css` (as cores ficam no começo) |
-| Tema, menu e animação de entrada | `assets/js/main.js` |
+| Tema escuro, claro ou do sistema | `assets/js/tema.js` |
+| Menu, botão do tema e animação de entrada | `assets/js/main.js` |
+| Versão e o que mudou | `package.json`, rodapé do `index.html` e `CHANGELOG.md` |
 | Capturas dos projetos | `assets/images/projetos/` (WebP, 800×500) |
 | Imagem que aparece ao compartilhar o link | `assets/images/og-image.jpg` (1200×630) |
 | Cache e segurança no Netlify | `_headers` |
@@ -29,10 +31,18 @@ Se o endereço do site mudar, troque-o também no começo do `index.html`: ele a
 
 ## Como funciona
 
-- O tema segue o do sistema, e a escolha feita no botão fica salva no navegador.
+- O tema começa escuro. O botão passa por escuro, claro e o do sistema, e a escolha fica salva no navegador.
 - Sem JavaScript, todo o conteúdo e o menu continuam disponíveis.
 - Quem ativa "reduzir movimento" no sistema não vê animações.
 - Nada vem de outros sites: ícones, fontes e imagens estão no repositório.
+
+## Testes
+
+Com Node 22 ou mais novo, sem instalar nada:
+
+```bash
+npm test
+```
 
 ## Licença
 
