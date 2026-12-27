@@ -1,8 +1,8 @@
 # Portfólio de Patrick Souza
 
-Página única com apresentação, projetos, tecnologias e contato. HTML, CSS e JavaScript puro, sem framework e sem etapa de build.
+Apresentação, projetos, tecnologias, contato e a retrospectiva do ano. HTML, CSS e JavaScript puro, sem framework e sem dependências.
 
-**[Abrir o portfólio](https://patricksouza-portfolio.netlify.app/)**
+**[Abrir o portfólio](https://patricksouza-portfolio.netlify.app/)** ou ir direto à **[Retrospectiva 2026](https://patricksouza-portfolio.netlify.app/retrospectiva-2026/)**
 
 ## Rodar no computador
 
@@ -28,6 +28,18 @@ Depois abra <http://localhost:8000>.
 | Cache e segurança no Netlify | `_headers` |
 
 Se o endereço do site mudar, troque-o também no começo do `index.html`: ele aparece em `canonical`, nas marcações `og:` e nos dados estruturados.
+
+## Mudar a retrospectiva
+
+Os textos e números ficam em `dados/retrospectiva-2026.json`, cada número com a sua fonte. Depois de mudar o arquivo, rode:
+
+```bash
+npm run montar
+```
+
+O comando refaz `retrospectiva-2026/index.html`. A página não busca dados quando abre, então não depende de nenhuma API. Rode também depois de mudar a versão no `package.json`.
+
+Se os números mudarem, refaça a imagem de compartilhamento: abra `ferramentas/cartao.html` em uma janela de 1200×630, capture e salve em `assets/images/retrospectiva-2026.jpg`.
 
 ## Como funciona
 

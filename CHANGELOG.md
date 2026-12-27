@@ -2,6 +2,8 @@
 
 ## 4.1.0 (27/12/2026)
 
+- **Retrospectiva 2026:** uma página com os números do ano, a linha do tempo, seis projetos e o que cada um ensinou. A entrada fica na página inicial e no menu.
+- **Cartão para compartilhar** a retrospectiva, com botão de copiar o link.
 - **Tema escuro, claro ou o do sistema.** O padrão agora é o escuro, e o botão do topo passa pelos três.
 - **Ciano e roxo** nos detalhes, como nos outros projetos.
 - **Versão visível no rodapé,** com link para este histórico.
