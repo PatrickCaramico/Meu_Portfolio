@@ -4,14 +4,29 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gerar } from '../ferramentas/montar.mjs';
 
 const raiz = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const ler = (f) => readFileSync(join(raiz, f), 'utf8');
-const PAGINAS = ['index.html'];
+const PAGINAS = ['index.html', 'retrospectiva-2026/index.html'];
 const { version } = JSON.parse(ler('package.json'));
 
 test('a versão mais nova do CHANGELOG é a do package.json', () => {
   assert.equal(ler('CHANGELOG.md').match(/^## (\S+)/m)[1], version);
+});
+
+test('a página inicial leva à retrospectiva', () => {
+  assert.ok(ler('index.html').includes('href="./retrospectiva-2026/"'));
+});
+
+test('os arquivos gerados estão em dia com o JSON (se falhar: npm run montar)', () => {
+  for (const [arquivo, conteudo] of Object.entries(gerar())) assert.ok(ler(arquivo).replace(/\r\n/g, '\n') === conteudo, arquivo);
+});
+
+test('retrospectiva: cada número leva a fonte no código, e só projeto com demo ganha o link', () => {
+  const html = ler('retrospectiva-2026/index.html');
+  assert.equal(html.match(/<!-- Fonte: /g).length, 4);
+  assert.equal(html.match(/Abrir a demo/g).length, 5);
 });
 
 for (const pagina of PAGINAS) {
