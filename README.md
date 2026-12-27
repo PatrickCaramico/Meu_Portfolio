@@ -1,71 +1,39 @@
-# Portfólio v3 — Patrick Souza
+# Portfólio de Patrick Souza
 
-Portfólio pessoal em formato SPA (Single Page Application), atualmente na versão **v3**, com foco em design moderno, performance e experiência do usuário.
+Página única com apresentação, projetos, tecnologias e contato. HTML, CSS e JavaScript puro, sem framework e sem etapa de build.
 
-## ✨ Visão geral
+**[Abrir o portfólio](https://patricksouza-portfolio.netlify.app/)**
 
-Este projeto apresenta:
+## Rodar no computador
 
-- **Hero** com destaque profissional e CTA.
-- **Sobre mim** com foco em trajetória e direcionamento técnico.
-- **Projetos recentes** com links de demo e GitHub.
-- **Habilidades** com layout visual por grupos (Linguagens & Frameworks, Design & Layout, Ferramentas & Plataformas), incluindo ícones em estilo de referência.
-- **Contato** com formulário e links sociais.
-- **Tema claro/escuro** com persistência via `localStorage`.
-- **Animações de entrada** com `IntersectionObserver`.
-
-## 🧱 Stack utilizada
-
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Phosphor Icons
-- Devicon (ícones de tecnologias)
-- Google Fonts (Inter)
-
-## 📁 Estrutura do projeto
-
-```text
-Portfolio_v3/
-├── index.html
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   ├── images/
-│   └── js/
-│       └── main.js
-└── config/
-    └── package.json
-```
-
-## 🚀 Como executar localmente
-
-### Opção 1 (rápida, sem instalar nada no projeto)
-
-Abra o arquivo `index.html` no navegador.
-
-### Opção 2 (servidor local recomendado)
-
-Na raiz do projeto, execute:
+Abra o `index.html` no navegador. Se preferir um servidor local, com Python instalado:
 
 ```bash
-npx serve .
+python -m http.server 8000
 ```
 
-Depois acesse a URL exibida no terminal (geralmente `http://localhost:3000`).
+Depois abra <http://localhost:8000>.
 
-## 🎨 Personalização
+## Onde mudar
 
-- Conteúdo e seções: `index.html`
-- Estilos visuais e responsividade: `assets/css/style.css`
-- Interações (menu mobile, tema, animações, formulário): `assets/js/main.js`
+| O quê | Arquivo |
+| --- | --- |
+| Textos, projetos e links | `index.html` |
+| Cores, fontes e layout | `assets/css/style.css` (as cores ficam no começo) |
+| Tema, menu e animação de entrada | `assets/js/main.js` |
+| Capturas dos projetos | `assets/images/projetos/` (WebP, 800×500) |
+| Imagem que aparece ao compartilhar o link | `assets/images/og-image.jpg` (1200×630) |
+| Cache e segurança no Netlify | `_headers` |
 
-## 📌 Próximas melhorias sugeridas
+Se o endereço do site mudar, troque-o também no começo do `index.html`: ele aparece em `canonical`, nas marcações `og:` e nos dados estruturados.
 
-- Ajustar links reais de contato (LinkedIn, GitHub e e-mail).
-- Integrar envio real do formulário (ex.: EmailJS, Formspree ou backend próprio).
-- Otimizar imagens para web (compressão e formatos modernos).
+## Como funciona
 
-## 📄 Licença
+- O tema segue o do sistema, e a escolha feita no botão fica salva no navegador.
+- Sem JavaScript, todo o conteúdo e o menu continuam disponíveis.
+- Quem ativa "reduzir movimento" no sistema não vê animações.
+- Nada vem de outros sites: ícones, fontes e imagens estão no repositório.
 
-Este projeto está sob licença MIT, conforme definido em `config/package.json`.
+## Licença
+
+[MIT](LICENSE) para o código. A foto e a identidade pessoal não fazem parte da licença. As fontes Inter e Space Grotesk seguem a [SIL Open Font License](assets/fonts/OFL.txt).
