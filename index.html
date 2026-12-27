@@ -4,35 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!--
-      ============================================================
-      SEO + PRÉVIA DE COMPARTILHAMENTO (LinkedIn / WhatsApp)
-      TODO: troque TODAS as ocorrências de https://SEU-DOMINIO.com/
-      pela URL final onde o portfólio será publicado.
-      (WhatsApp/LinkedIn exigem URL absoluta na og:image.)
-      ============================================================
-    -->
-    <title>Patrick Souza — Desenvolvedor Full-Stack</title>
-    <meta
-      name="description"
-      content="Patrick Souza, desenvolvedor Full-Stack e Analista de Sistemas. JavaScript, PHP, Node.js e MySQL, com bagagem em suporte técnico, redes e infraestrutura. Veja os case studies de FocoWave, ClickTime e ClickColor."
-    />
+    <title>Patrick Souza | Suporte técnico e desenvolvimento web</title>
+    <meta name="description" content="Patrick Souza trabalha com suporte técnico na Foundever, cursa Sistemas de Informação na Uninove e desenvolve projetos web e com IA." />
     <meta name="author" content="Patrick Souza" />
-    <link rel="canonical" href="https://SEU-DOMINIO.com/" />
+    <link rel="canonical" href="https://patricksouza-portfolio.netlify.app/" />
     <meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)" />
 
-    <meta property="og:type" content="profile" />
+    <!-- Prévia do link (LinkedIn, WhatsApp): og:image precisa de endereço completo -->
+    <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Patrick Souza — Desenvolvedor Full-Stack" />
-    <meta
-      property="og:description"
-      content="Sistemas web de ponta a ponta, com a visão de quem já esteve no suporte e na infraestrutura."
-    />
-    <meta property="og:url" content="https://SEU-DOMINIO.com/" />
-    <meta property="og:image" content="https://SEU-DOMINIO.com/assets/images/og-image.png" />
+    <meta property="og:site_name" content="Patrick Souza" />
+    <meta property="og:title" content="Patrick Souza | Suporte técnico e desenvolvimento web" />
+    <meta property="og:description" content="Patrick Souza trabalha com suporte técnico na Foundever, cursa Sistemas de Informação na Uninove e desenvolve projetos web e com IA." />
+    <meta property="og:url" content="https://patricksouza-portfolio.netlify.app/" />
+    <meta property="og:image" content="https://patricksouza-portfolio.netlify.app/assets/images/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Foto de Patrick Souza ao lado do nome e da área de atuação" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
@@ -53,62 +42,35 @@
       })();
     </script>
 
-    <!-- Fontes: Space Grotesk (títulos), Inter (texto), JetBrains Mono (rótulos) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;700&display=swap"
-    />
-
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/space-grotesk.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/inter.woff2" crossorigin />
     <link rel="preload" as="image" href="./assets/images/patrick-souza-cutout.webp" type="image/webp" />
     <link rel="stylesheet" href="./assets/css/style.css" />
 
-    <!-- Dados estruturados (Google entende quem você é) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Patrick Souza",
-        "jobTitle": "Desenvolvedor Full-Stack",
-        "url": "https://SEU-DOMINIO.com/",
-        "image": "https://SEU-DOMINIO.com/assets/images/patrick-souza-cutout.webp",
-        "sameAs": [
-          "https://github.com/PatrickCaramico",
-          "https://www.linkedin.com/in/patrickcaramico/"
-        ],
-        "knowsAbout": ["JavaScript", "PHP", "Node.js", "MySQL", "HTML5", "CSS3", "Redes de computadores", "Suporte técnico", "n8n"]
+        "jobTitle": "Analista de Suporte Técnico Jr",
+        "worksFor": { "@type": "Organization", "name": "Foundever" },
+        "url": "https://patricksouza-portfolio.netlify.app/",
+        "image": "https://patricksouza-portfolio.netlify.app/assets/images/patrick-souza-cutout.webp",
+        "sameAs": ["https://github.com/PatrickCaramico", "https://www.linkedin.com/in/patrickcaramico/"]
       }
     </script>
   </head>
 
   <body>
-    <!--
-      ============================================================
-      SPRITE DE ÍCONES (SVG inline)
-      Substitui as bibliotecas Phosphor + Devicon via CDN:
-      zero requisições extras e zero JavaScript de terceiros.
-      Uso: <svg class="icon"><use href="#i-github"></use></svg>
-      ============================================================
-    -->
+    <!-- Ícones em SVG dentro da página: nenhuma biblioteca externa -->
     <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
       <defs>
         <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
         <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></symbol>
-        <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></symbol>
-        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></symbol>
-        <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></symbol>
-        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10" /></symbol>
         <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></symbol>
         <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></symbol>
         <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
         <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
-        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z" /><path d="m9 12 2 2 4-4" /></symbol>
-        <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="16" y="16" width="6" height="6" rx="1" /><path d="M12 8v4M5 16v-4h14v4" /></symbol>
-        <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4" /><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M22 21c0-3-1.5-5-4-5.6" /></symbol>
-        <symbol id="i-play" viewBox="0 0 24 24"><path class="fill" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z" /></symbol>
-        <symbol id="i-pause" viewBox="0 0 24 24"><rect class="fill" x="6" y="4" width="4" height="16" rx="1" /><rect class="fill" x="14" y="4" width="4" height="16" rx="1" /></symbol>
-        <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7Z" /></symbol>
         <symbol id="i-github" viewBox="0 0 24 24"><path class="fill" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3" /></symbol>
         <symbol id="i-linkedin" viewBox="0 0 24 24"><path class="fill" d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.3ZM5.3 7.4a2.1 2.1 0 1 1 0-4.1 2.1 2.1 0 0 1 0 4.1Zm1.8 13.1H3.6V9h3.5v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z" /></symbol>
       </defs>
@@ -126,24 +88,17 @@
         </a>
 
         <ul class="nav__list" id="nav-menu">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
           <li><a href="#projetos" class="nav__link">Projetos</a></li>
-          <li><a href="#diferencial" class="nav__link">Diferencial</a></li>
-          <li><a href="#stack" class="nav__link">Stack</a></li>
-          <li><a href="#trajetoria" class="nav__link">Trajetória</a></li>
+          <li><a href="#stack" class="nav__link">Tecnologias</a></li>
           <li><a href="#contato" class="nav__link">Contato</a></li>
         </ul>
 
         <div class="nav__actions">
-          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Alternar entre tema claro e escuro">
             <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"></use></svg>
             <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"></use></svg>
           </button>
-
-          <!-- TODO: coloque seu currículo em assets/cv/Patrick-Souza-CV.pdf -->
-          <a class="btn btn--primary btn--sm nav__cv" href="./assets/cv/Patrick-Souza-CV.pdf" download>
-            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
-            CV
-          </a>
 
           <button
             class="icon-btn nav__toggle"
@@ -161,459 +116,168 @@
     </header>
 
     <main id="conteudo">
-      <!-- ===================== HERO (primeiros 10 segundos) ===================== -->
       <section class="hero" id="topo" aria-labelledby="hero-title">
         <div class="container hero__grid">
           <div class="hero__content">
-            <p class="badge">
-              <span class="badge__dot" aria-hidden="true"></span>
-              Disponível para oportunidades
-            </p>
-
-            <h1 class="hero__title" id="hero-title">
-              Desenvolvo sistemas web de ponta a ponta —
-              <span class="accent">do servidor à interface.</span>
-            </h1>
-
+            <h1 class="hero__title" id="hero-title">Patrick Souza</h1>
+            <p class="hero__role">Analista de Suporte Técnico Jr na Foundever</p>
             <p class="hero__lead">
-              Sou <strong>Patrick Souza</strong>, desenvolvedor Full-Stack e Analista de Sistemas
-              (JavaScript, PHP, Node.js, MySQL). Antes de programar, trabalhei com suporte técnico,
-              redes e infraestrutura. Por isso escrevo código que aguenta falhas reais e que o
-              usuário final entende.
+              Trabalho com suporte técnico, com cobertura L2, e curso Sistemas de Informação na Uninove.
+              Nos meus projetos, desenvolvo aplicações web e um assistente pessoal com IA.
             </p>
-
             <div class="hero__ctas">
-              <a href="#projetos" class="btn btn--primary">
-                Ver projetos
-                <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-              </a>
-              <a href="./assets/cv/Patrick-Souza-CV.pdf" class="btn btn--ghost" download>
-                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
-                Baixar CV
-              </a>
-              <div class="hero__socials">
-                <a class="icon-btn icon-btn--outline" href="https://github.com/PatrickCaramico" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Patrick Souza (abre em nova aba)">
-                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
-                </a>
-                <a class="icon-btn icon-btn--outline" href="https://www.linkedin.com/in/patrickcaramico/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Patrick Souza (abre em nova aba)">
-                  <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
-                </a>
-              </div>
+              <a href="#projetos" class="btn btn--primary">Ver projetos <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/patrickcaramico/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg> LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+              <a class="btn btn--ghost" href="https://github.com/PatrickCaramico" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> GitHub<span class="sr-only"> (abre em nova aba)</span></a>
             </div>
           </div>
-
-          <!-- Foto + "cartão de terminal" com o resumo do perfil -->
-          <div class="hero__visual">
-            <!--
-              Retrato recortado (fundo transparente) sobre um "palco" com a cor
-              do portfólio. A cabeça ultrapassa a borda superior do cartão
-              (efeito pop-out) via clip-path no .portrait__img.
-            -->
-            <figure class="portrait">
-              <div class="portrait__stage" aria-hidden="true"></div>
-              <img
-                src="./assets/images/patrick-souza-cutout.webp"
-                alt="Foto de Patrick Souza, de camisa azul e braços cruzados"
-                width="760"
-                height="927"
-                class="portrait__img"
-                fetchpriority="high"
-              />
-              <span class="portrait__chip portrait__chip--a" aria-hidden="true">&lt;/&gt; Full-Stack</span>
-              <span class="portrait__chip portrait__chip--b" aria-hidden="true">
-                <svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg> Suporte &amp; Redes
-              </span>
-            </figure>
-            <div class="terminal" aria-hidden="true">
-              <div class="terminal__bar"><span></span><span></span><span></span></div>
-              <pre class="terminal__body"><span class="t-prompt">$</span> whoami
-<span class="t-out">dev full-stack · analista de sistemas</span>
-<span class="t-prompt">$</span> cat background.txt
-<span class="t-out">suporte técnico · redes · infra</span>
-<span class="t-prompt">$</span> deploy --status
-<span class="t-ok">✓ 4 projetos no ar</span></pre>
-            </div>
-          </div>
+          <figure class="portrait">
+            <div class="portrait__stage" aria-hidden="true"></div>
+            <img class="portrait__img" src="./assets/images/patrick-souza-cutout.webp" alt="Patrick Souza de óculos e camisa azul, sorrindo de braços cruzados" width="760" height="927" fetchpriority="high" />
+          </figure>
         </div>
+      </section>
 
-        <!-- Faixa de prova: fatos rápidos e verificáveis -->
+      <section class="section section--alt" id="sobre" aria-labelledby="sobre-title">
         <div class="container">
-          <ul class="proof" aria-label="Destaques">
-            <li class="proof__item">
-              <span class="proof__value">4</span>
-              <span class="proof__label">projetos publicados com demo ao vivo</span>
+          <h2 class="section__title" id="sobre-title">Sobre mim</h2>
+          <dl class="facts">
+            <div class="facts__item">
+              <dt>Trabalho</dt>
+              <dd><strong>Analista de Suporte Técnico Jr</strong>Foundever, com cobertura L2</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Formação</dt>
+              <dd><strong>Sistemas de Informação</strong>Graduação em andamento na Uninove</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Projetos</dt>
+              <dd><strong>Desenvolvimento web e IA</strong>Seis projetos com código aberto no GitHub</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="projetos" aria-labelledby="projetos-title">
+        <div class="container">
+          <h2 class="section__title" id="projetos-title">Projetos</h2>
+          <ul class="cards">
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/ia-jarvis.webp" alt="Página do IA_Jarvis, com o nome do assistente sobre fundo azul" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">IA_Jarvis</h3>
+                <p class="card__text">Assistente pessoal para Windows, em português: conversa por voz ou texto, desbloqueia por rosto ou PIN e organiza tarefas e agenda.</p>
+                <ul class="tags" aria-label="Tecnologias do IA_Jarvis"><li>Python</li><li>JavaScript</li><li>IA</li></ul>
+                <div class="card__links">
+                <a class="btn btn--primary btn--sm" href="https://projeto-jarvis-ia.netlify.app/" target="_blank" rel="noopener noreferrer">Ver o site <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg><span class="sr-only"> do IA_Jarvis (abre em nova aba)</span></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/IA_Jarvis" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do IA_Jarvis (abre em nova aba)</span></a>
+                </div>
+              </div>
             </li>
-            <li class="proof__item">
-              <span class="proof__value">SI</span>
-              <!-- TODO: se quiser, inclua o ano de conclusão. Ex.: "Bacharelado em SI · conclusão 2026" -->
-              <span class="proof__label">Bacharelado em Sistemas de Informação (em conclusão)</span>
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/vem-girar.webp" alt="Roleta colorida de jogos de tabuleiro no Vem Girar!" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">Vem Girar!</h3>
+                <p class="card__text">Roletas para decidir o que assistir ou jogar, com filtros e listas próprias. Funciona sem login e sem internet.</p>
+                <ul class="tags" aria-label="Tecnologias do Vem Girar!"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                <div class="card__links">
+                <a class="btn btn--primary btn--sm" href="https://patrickcaramico.github.io/Girando/" target="_blank" rel="noopener noreferrer">Abrir o app <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg><span class="sr-only"> do Vem Girar! (abre em nova aba)</span></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/Girando" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do Vem Girar! (abre em nova aba)</span></a>
+                </div>
+              </div>
             </li>
-            <li class="proof__item">
-              <span class="proof__value">Infra</span>
-              <!-- TODO: se quiser, inclua o tempo de experiência. Ex.: "3 anos em Suporte & Redes" -->
-              <span class="proof__label">bagagem em Suporte Técnico, Redes e Infraestrutura</span>
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/focowave.webp" alt="Timer do FocoWave com botões de iniciar, pular e reiniciar" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">FocoWave</h3>
+                <p class="card__text">Timer Pomodoro com sons de fundo, dias em sequência e painel de progresso. Dá para usar como visitante ou com a conta Google.</p>
+                <ul class="tags" aria-label="Tecnologias do FocoWave"><li>JavaScript</li><li>Firebase Auth</li><li>Chart.js</li></ul>
+                <div class="card__links">
+                <a class="btn btn--primary btn--sm" href="https://focowaves.netlify.app/" target="_blank" rel="noopener noreferrer">Abrir o app <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg><span class="sr-only"> do FocoWave (abre em nova aba)</span></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/FocoWave" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do FocoWave (abre em nova aba)</span></a>
+                </div>
+              </div>
+            </li>
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/inventario.webp" alt="Painel de estoque com totais, indicadores e gráfico por categoria" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">Sistema de Inventário</h3>
+                <p class="card__text">Controle de estoque com perfis de acesso, indicadores e registro de cada mudança. Tem testes automáticos no GitHub.</p>
+                <ul class="tags" aria-label="Tecnologias do Sistema de Inventário"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+                <div class="card__links">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/Sistema_Inventario" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do Sistema de Inventário (abre em nova aba)</span></a>
+                </div>
+              </div>
+            </li>
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/clickcolor.webp" alt="Paleta de cinco cores no ClickColor, cada uma com o valor do contraste" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">ClickColor</h3>
+                <p class="card__text">Gerador de paletas que mostra o contraste de cada cor, simula daltonismo e exporta os códigos.</p>
+                <ul class="tags" aria-label="Tecnologias do ClickColor"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                <div class="card__links">
+                <a class="btn btn--primary btn--sm" href="https://clickcolors.netlify.app/" target="_blank" rel="noopener noreferrer">Abrir o app <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg><span class="sr-only"> do ClickColor (abre em nova aba)</span></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/ClickColor" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do ClickColor (abre em nova aba)</span></a>
+                </div>
+              </div>
+            </li>
+            <li class="card reveal">
+              <img class="card__img" src="./assets/images/projetos/keymark.webp" alt="Formulário do KeyMark para guardar um link ou uma nota" width="800" height="500" loading="lazy" decoding="async" />
+              <div class="card__body">
+                <h3 class="card__title">KeyMark</h3>
+                <p class="card__text">Fila de links e anotações para ler, assistir ou testar depois, com prioridade, cronômetro e backup em arquivo.</p>
+                <ul class="tags" aria-label="Tecnologias do KeyMark"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+                <div class="card__links">
+                <a class="btn btn--primary btn--sm" href="https://keymark.netlify.app/" target="_blank" rel="noopener noreferrer">Abrir o app <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg><span class="sr-only"> do KeyMark (abre em nova aba)</span></a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/KeyMark" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código<span class="sr-only"> do KeyMark (abre em nova aba)</span></a>
+                </div>
+              </div>
             </li>
           </ul>
         </div>
       </section>
 
-      <!-- ===================== PROJETOS (CASE STUDIES) ===================== -->
-      <section class="section" id="projetos" aria-labelledby="projetos-title">
+      <section class="section section--alt" id="stack" aria-labelledby="stack-title">
         <div class="container">
-          <header class="section__head reveal">
-            <p class="eyebrow">// projetos em destaque</p>
-            <h2 class="section__title" id="projetos-title">Problemas reais, resolvidos de ponta a ponta</h2>
-            <p class="section__lead">
-              Nada de print estático: os vídeos abaixo são gravações reais dos apps em uso.
-              Cada um começa com um problema concreto, e os capítulos mostram a solução acontecendo.
-            </p>
-          </header>
-
-          <!--
-            ============================================================
-            CASE STUDIES EM VÍDEO
-            - Cada vídeo é uma gravação real do app em uso (sem som, em loop).
-            - O vídeo só é baixado quando chega perto da tela (data-src)
-              e pausa quando sai dela (ver main.js → "VÍDEOS DOS PROJETOS").
-            - Os itens de "A solução técnica" são CAPÍTULOS do vídeo:
-              data-at = segundo em que o trecho começa. Clicar pula para ele.
-            ============================================================
-          -->
-
-          <!-- ---------- CASE 01: FocoWave (mockup de celular) ---------- -->
-          <article class="case case--phone reveal" data-tone="focowave" aria-labelledby="case-focowave">
-            <div class="case__media">
-              <div class="phone">
-                <div class="phone__island" aria-hidden="true"></div>
-                <div class="player" data-player>
-                  <video class="player__video" muted playsinline loop preload="none"
-                    data-src="./assets/video/focowave.mp4" data-poster="./assets/video/focowave-poster.webp"
-                    width="600" height="1200" aria-label="Demonstração em vídeo do FocoWave: entrada como visitante, timer com sons e dashboard de progresso"></video>
-                  <span class="player__live" aria-hidden="true"><i></i>demo real</span>
-                  <button class="player__toggle" type="button" aria-label="Pausar demonstração">
-                    <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
-                    <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="case__body">
-              <p class="case__index"><span>01</span> Produtividade</p>
-              <h3 class="case__title" id="case-focowave">FocoWave</h3>
-              <p class="case__pitch">Timer Pomodoro que transforma foco em hábito visível.</p>
-
-              <div class="case__block">
-                <h4 class="case__label">O problema</h4>
-                <p>Timers comuns não criam hábito: você usa, fecha a aba e não sabe se está evoluindo. Muitos ainda pedem cadastro antes de você poder testar.</p>
-              </div>
-
-              <div class="case__block">
-                <h4 class="case__label">A solução técnica <em>· clique para ver no vídeo</em></h4>
-                <ol class="chapters">
-                  <li><button class="chapter" type="button" data-at="0"><span class="chapter__bar"><i></i></span><strong>Começo sem atrito</strong><span>Login Google via Firebase Auth <em>ou</em> modo visitante com persistência local completa.</span></button></li>
-                  <li><button class="chapter" type="button" data-at="3"><span class="chapter__bar"><i></i></span><strong>Foco com contexto</strong><span>Timer configurável, sons de fundo e favoritos que se reorganizam sozinhos.</span></button></li>
-                  <li><button class="chapter" type="button" data-at="9.5"><span class="chapter__bar"><i></i></span><strong>Progresso visível</strong><span><em>Streak</em> diário, dashboard com Chart.js e temas claro/escuro.</span></button></li>
-                </ol>
-              </div>
-
-              <ul class="tags" aria-label="Stack utilizada">
-                <li>JavaScript ES6+</li><li>Firebase Auth</li><li>Chart.js</li><li>localStorage</li><li>HTML5/CSS3</li>
-              </ul>
-
-              <div class="case__links">
-                <a class="btn btn--primary btn--sm" href="https://focowaves.netlify.app/" target="_blank" rel="noopener noreferrer">
-                  Testar ao vivo <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/FocoWave" target="_blank" rel="noopener noreferrer">
-                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ---------- CASE 02: ClickTime V3 (navegador) ---------- -->
-          <article class="case case--reverse reveal" data-tone="clicktime" aria-labelledby="case-clicktime">
-            <div class="case__media">
-              <div class="browser">
-                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span><em>clicktimev3.netlify.app</em></div>
-                <div class="player" data-player>
-                  <video class="player__video" muted playsinline loop preload="none"
-                    data-src="./assets/video/clicktime.mp4" data-poster="./assets/video/clicktime-poster.webp"
-                    width="1280" height="800" aria-label="Demonstração em vídeo do ClickTime V3: login como administrador, timer com nome de evento e troca de temas"></video>
-                  <span class="player__live" aria-hidden="true"><i></i>demo real</span>
-                  <button class="player__toggle" type="button" aria-label="Pausar demonstração">
-                    <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
-                    <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="case__body">
-              <p class="case__index"><span>02</span> Gestão de tempo e acesso</p>
-              <h3 class="case__title" id="case-clicktime">ClickTime V3</h3>
-              <p class="case__pitch">Timer de foco com controle de acesso por perfil e regras de sessão.</p>
-
-              <div class="case__block">
-                <h4 class="case__label">O problema</h4>
-                <p>Quando várias pessoas usam o mesmo sistema, é preciso definir quem pode fazer o quê e por quanto tempo. E a sessão não pode expirar no meio de uma contagem.</p>
-              </div>
-
-              <div class="case__block">
-                <h4 class="case__label">A solução técnica <em>· clique para ver no vídeo</em></h4>
-                <ol class="chapters">
-                  <li><button class="chapter" type="button" data-at="0"><span class="chapter__bar"><i></i></span><strong>Login por perfil</strong><span>Admin, usuário e convidado, cada um com limites próprios (sessões de 2h e 45 min).</span></button></li>
-                  <li><button class="chapter" type="button" data-at="8.2"><span class="chapter__bar"><i></i></span><strong>Sessão inteligente</strong><span>A expiração é adiada enquanto o timer roda, com carência configurável quando ele para.</span></button></li>
-                  <li><button class="chapter" type="button" data-at="14.5"><span class="chapter__bar"><i></i></span><strong>Painel admin e temas</strong><span>Gestão de usuários, duração de sessão e presets visuais aplicados em tempo real.</span></button></li>
-                </ol>
-              </div>
-
-              <ul class="tags" aria-label="Stack utilizada">
-                <li>JavaScript ES6+</li><li>Web Storage</li><li>Notifications API</li><li>Fullscreen API</li><li>HTML5/CSS3</li>
-              </ul>
-
-              <div class="case__links">
-                <a class="btn btn--primary btn--sm" href="https://clicktimev3.netlify.app/app/html/login.html" target="_blank" rel="noopener noreferrer">
-                  Testar ao vivo <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/ClickTime_V3" target="_blank" rel="noopener noreferrer">
-                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código
-                </a>
-              </div>
-              <p class="case__note">Login de demonstração: <code>admin</code> / <code>123456</code></p>
-            </div>
-          </article>
-
-          <!-- ---------- CASE 03: ClickColor (navegador) ---------- -->
-          <article class="case reveal" data-tone="clickcolor" aria-labelledby="case-clickcolor">
-            <div class="case__media">
-              <div class="browser">
-                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span><em>clickcolors.netlify.app</em></div>
-                <div class="player" data-player>
-                  <video class="player__video" muted playsinline loop preload="none"
-                    data-src="./assets/video/clickcolor.mp4" data-poster="./assets/video/clickcolor-poster.webp"
-                    width="1280" height="800" aria-label="Demonstração em vídeo do ClickColor: geração de paletas, bloqueio de cores, simulação de daltonismo e preview em site"></video>
-                  <span class="player__live" aria-hidden="true"><i></i>demo real</span>
-                  <button class="player__toggle" type="button" aria-label="Pausar demonstração">
-                    <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
-                    <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="case__body">
-              <p class="case__index"><span>03</span> Ferramenta para designers e devs</p>
-              <h3 class="case__title" id="case-clickcolor">ClickColor</h3>
-              <p class="case__pitch">Gerador de paletas que verifica acessibilidade, não só estética.</p>
-
-              <div class="case__block">
-                <h4 class="case__label">O problema</h4>
-                <p>Escolher uma paleta bonita é fácil. Difícil é garantir que ela seja legível para todos, inclusive para pessoas com daltonismo, e levá-la pronta para o código.</p>
-              </div>
-
-              <div class="case__block">
-                <h4 class="case__label">A solução técnica <em>· clique para ver no vídeo</em></h4>
-                <ol class="chapters">
-                  <li><button class="chapter" type="button" data-at="0"><span class="chapter__bar"><i></i></span><strong>Paletas instantâneas</strong><span>Geração harmônica via HSL com um clique ou com a barra de espaço.</span></button></li>
-                  <li><button class="chapter" type="button" data-at="3.3"><span class="chapter__bar"><i></i></span><strong>Acessibilidade embutida</strong><span>Bloqueio de cores, selo WCAG AA em cada cor e simulação de daltonismo.</span></button></li>
-                  <li><button class="chapter" type="button" data-at="9.4"><span class="chapter__bar"><i></i></span><strong>Preview e exportação</strong><span>Aplica a cor num mini-site real e exporta HEX, RGB, HSL e CSS Variables.</span></button></li>
-                </ol>
-              </div>
-
-              <ul class="tags" aria-label="Stack utilizada">
-                <li>JavaScript ES6+</li><li>Modelo de cor HSL</li><li>WCAG</li><li>SweetAlert2</li><li>CSS3</li>
-              </ul>
-
-              <div class="case__links">
-                <a class="btn btn--primary btn--sm" href="https://clickcolors.netlify.app/" target="_blank" rel="noopener noreferrer">
-                  Testar ao vivo <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/PatrickCaramico/ClickColor" target="_blank" rel="noopener noreferrer">
-                  <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Código
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ---------- OUTROS PROJETOS ---------- -->
-          <div class="more reveal">
-            <h3 class="more__title">Automação &amp; IA</h3>
-            <article class="mini" aria-labelledby="mini-gmail">
-              <img src="./assets/images/gmail-spam.webp" alt="" width="416" height="594" loading="lazy" decoding="async" class="mini__img" />
-              <div class="mini__body">
-                <h4 class="mini__name" id="mini-gmail">
-                  <svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg>
-                  Gmail Spam Cleaner
-                </h4>
-                <p>
-                  Front-end que dispara um webhook no <strong>n8n</strong>. O fluxo usa a <strong>Gmail API</strong>
-                  para apagar spam em lote e também roda sozinho a cada hora. Interface e automação
-                  conversando por HTTP.
-                </p>
-                <ul class="tags tags--sm" aria-label="Stack utilizada">
-                  <li>n8n</li><li>Gmail API</li><li>Webhooks</li><li>JavaScript</li>
-                </ul>
-                <div class="case__links">
-                  <a class="link" href="https://spam-ia-gmail.netlify.app/" target="_blank" rel="noopener noreferrer">Ver ao vivo <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
-                  <a class="link" href="https://github.com/PatrickCaramico/gmail-spam-cleaner" target="_blank" rel="noopener noreferrer">Código <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== DIFERENCIAL (SUPORTE + DEV) ===================== -->
-      <section class="section section--alt" id="diferencial" aria-labelledby="diferencial-title">
-        <div class="container">
-          <header class="section__head reveal">
-            <p class="eyebrow">// por que isso importa para o seu time</p>
-            <h2 class="section__title" id="diferencial-title">Eu já estive do outro lado do chamado</h2>
-            <p class="section__lead">
-              No suporte técnico e na infraestrutura eu vi onde o software quebra de verdade. Hoje levo
-              essa visão para cada linha de código.
-            </p>
-          </header>
-
-          <div class="pillars">
-            <article class="pillar reveal">
-              <span class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
-              <h3 class="pillar__title">Código resiliente</h3>
-              <p>Penso no erro antes de o usuário encontrá-lo: rede instável, navegador antigo, clique duplo, sessão expirada.</p>
-              <p class="pillar__proof"><span>na prática →</span> o ClickTime adia a expiração da sessão enquanto o timer está rodando.</p>
-            </article>
-
-            <article class="pillar reveal">
-              <span class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></span>
-              <h3 class="pillar__title">Visão de rede e segurança</h3>
-              <p>Entendo o caminho até o servidor: DNS, HTTP, domínios, autenticação e permissões. Isso evita o clássico "na minha máquina funciona".</p>
-              <p class="pillar__proof"><span>na prática →</span> controle de acesso por perfil no ClickTime e configuração de domínios do Firebase Auth no FocoWave.</p>
-            </article>
-
-            <article class="pillar reveal">
-              <span class="pillar__icon"><svg class="icon" aria-hidden="true"><use href="#i-users"></use></svg></span>
-              <h3 class="pillar__title">Foco no usuário final</h3>
-              <p>Interfaces claras, mensagens de erro úteis e documentação que outra pessoa consegue seguir.</p>
-              <p class="pillar__proof"><span>na prática →</span> contraste WCAG e simulação de daltonismo no ClickColor; READMEs com passo a passo de deploy.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================== STACK (sem barras de %) ===================== -->
-      <section class="section" id="stack" aria-labelledby="stack-title">
-        <div class="container">
-          <header class="section__head reveal">
-            <p class="eyebrow">// stack</p>
-            <h2 class="section__title" id="stack-title">Ferramentas que eu uso, e onde usei</h2>
-          </header>
-
-          <div class="stack reveal">
+          <h2 class="section__title" id="stack-title">Tecnologias e onde usei</h2>
+          <div class="stack">
             <div class="stack__group">
-              <h3 class="stack__title">Front-end</h3>
+              <h3 class="stack__title">Interface</h3>
               <ul class="tags">
-                <li>JavaScript ES6+ <small>todos os projetos</small></li>
-                <li>HTML5 semântico</li>
-                <li>CSS3 / Responsivo</li>
-                <li>Bootstrap</li>
+                <li>JavaScript <small>todos os projetos</small></li>
+                <li>HTML e CSS <small>todos os projetos</small></li>
                 <li>Chart.js <small>FocoWave</small></li>
               </ul>
             </div>
             <div class="stack__group">
-              <h3 class="stack__title">Back-end &amp; Dados</h3>
-              <!-- TODO: quando publicar um projeto em PHP/MySQL ou Node.js, adicione <small>NomeDoProjeto</small> aqui -->
+              <h3 class="stack__title">Servidor e dados</h3>
               <ul class="tags">
-                <li>PHP</li>
-                <li>Node.js</li>
-                <li>MySQL</li>
+                <li>PHP <small>Inventário</small></li>
+                <li>MySQL <small>Inventário</small></li>
+                <li>Python <small>IA_Jarvis</small></li>
                 <li>Firebase Auth <small>FocoWave</small></li>
-                <li>Web Storage <small>ClickTime · ClickColor</small></li>
               </ul>
             </div>
             <div class="stack__group">
-              <h3 class="stack__title">Infra &amp; Ferramentas</h3>
+              <h3 class="stack__title">Publicação e testes</h3>
               <ul class="tags">
-                <li>Git / GitHub</li>
-                <li>Netlify <small>deploy de todos</small></li>
-                <li>Redes &amp; TCP/IP</li>
-                <li>Suporte &amp; troubleshooting</li>
-              </ul>
-            </div>
-            <div class="stack__group">
-              <h3 class="stack__title">Automação &amp; IA</h3>
-              <ul class="tags">
-                <li>n8n <small>Gmail Spam Cleaner</small></li>
-                <li>Webhooks &amp; APIs REST</li>
-                <li>Claude Code</li>
+                <li>Git e GitHub <small>todos os projetos</small></li>
+                <li>GitHub Actions <small>IA_Jarvis, Vem Girar!, Inventário</small></li>
+                <li>Netlify <small>FocoWave, ClickColor, KeyMark</small></li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ===================== TRAJETÓRIA ===================== -->
-      <section class="section section--alt" id="trajetoria" aria-labelledby="trajetoria-title">
-        <div class="container container--narrow">
-          <header class="section__head reveal">
-            <p class="eyebrow">// trajetória</p>
-            <h2 class="section__title" id="trajetoria-title">Da infraestrutura ao código</h2>
-          </header>
-
-          <!-- TODO: preencha os períodos (ex.: "2019 — 2022") em cada .timeline__when -->
-          <ol class="timeline">
-            <li class="timeline__item reveal">
-              <p class="timeline__when">Início da carreira</p>
-              <h3 class="timeline__title">Suporte Técnico, Redes &amp; Infraestrutura</h3>
-              <p>Atendimento a usuários, diagnóstico de hardware e software, configuração de redes. Foi onde aprendi a resolver problemas sob pressão e a explicar tecnologia para quem não é técnico.</p>
-            </li>
-            <li class="timeline__item reveal">
-              <p class="timeline__when">Em conclusão</p>
-              <h3 class="timeline__title">Bacharelado em Sistemas de Informação</h3>
-              <p>Base em engenharia de software, banco de dados, análise e modelagem de sistemas.</p>
-            </li>
-            <li class="timeline__item timeline__item--now reveal">
-              <p class="timeline__when">Hoje</p>
-              <h3 class="timeline__title">Desenvolvedor Full-Stack</h3>
-              <p>Projetos web publicados, do front-end à autenticação e persistência, e automações com n8n e IA.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- ===================== CONTATO ===================== -->
       <section class="section" id="contato" aria-labelledby="contato-title">
         <div class="container">
-          <div class="cta reveal">
-            <p class="eyebrow">// contato</p>
-            <h2 class="section__title" id="contato-title">Tem uma vaga ou um desafio técnico?</h2>
-            <p class="section__lead">
-              Estou aberto a oportunidades como desenvolvedor Full-Stack ou Analista de Sistemas.
-              Respondo rápido por e-mail ou LinkedIn.
-            </p>
-
-            <!--
-              TODO: troque SEU-EMAIL@exemplo.com pelo seu e-mail profissional
-              (aparece 2x abaixo: no href e no data-email).
-            -->
+          <div class="cta">
+            <h2 class="section__title" id="contato-title">Contato</h2>
+            <p class="section__lead">Para falar comigo, mande uma mensagem pelo LinkedIn.</p>
             <div class="cta__actions">
-              <a class="btn btn--primary" href="mailto:SEU-EMAIL@exemplo.com" id="email-link">
-                <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
-                Enviar e-mail
-              </a>
-              <button class="btn btn--ghost" type="button" id="copy-email" data-email="SEU-EMAIL@exemplo.com">
-                <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
-                Copiar e-mail
-              </button>
-              <a class="btn btn--ghost" href="https://www.linkedin.com/in/patrickcaramico/" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
-                LinkedIn
-              </a>
-              <a class="btn btn--ghost" href="https://github.com/PatrickCaramico" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
-                GitHub
-              </a>
+              <a class="btn btn--primary" href="https://www.linkedin.com/in/patrickcaramico/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg> LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+              <a class="btn btn--ghost" href="https://github.com/PatrickCaramico" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> GitHub<span class="sr-only"> (abre em nova aba)</span></a>
             </div>
           </div>
         </div>
@@ -621,14 +285,8 @@
     </main>
 
     <footer class="footer">
-      <div class="container footer__inner">
-        <p>© <span id="year">2026</span> Patrick Souza</p>
-        <p class="footer__meta">Feito à mão com HTML, CSS e JavaScript puro · sem frameworks</p>
-      </div>
+      <div class="container"><p>© <span id="year">2026</span> Patrick Souza</p></div>
     </footer>
-
-    <!-- Aviso acessível (lido por leitores de tela) para "e-mail copiado" -->
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="./assets/js/main.js" defer></script>
   </body>
