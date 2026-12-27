@@ -25,7 +25,7 @@ test('os arquivos gerados estão em dia com o JSON (se falhar: npm run montar)',
 
 test('retrospectiva: cada número leva a fonte no código, e só projeto com demo ganha o link', () => {
   const html = ler('retrospectiva-2026/index.html');
-  assert.equal(html.match(/<!-- Fonte: /g).length, 4);
+  assert.equal(html.match(/<!-- Fonte: /g).length, 5);
   assert.equal(html.match(/Abrir a demo/g).length, 5);
 });
 

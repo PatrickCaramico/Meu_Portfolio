@@ -7,6 +7,13 @@
 
   "numeros": [
     {
+      "id": "repositorios",
+      "valor": 52,
+      "rotulo": "repositórios públicos",
+      "detalhe": "O total no GitHub, somando todos os anos.",
+      "fonte": "API do GitHub em 27/12/2026: public_repos de PatrickCaramico."
+    },
+    {
       "id": "ativos",
       "valor": 14,
       "rotulo": "projetos com atividade no ano",
@@ -46,8 +53,8 @@
 
   "outraRegua": {
     "titulo": "O IA_Jarvis fica fora das 22",
-    "texto": "Ele não usa tags: cada versão entra no CHANGELOG do projeto, que chegou à 9.6.7 em 27/12/2026, com pull requests aceitos até o #278. São réguas diferentes, por isso não somo uma na outra.",
-    "fonte": "CHANGELOG.md e pull requests de PatrickCaramico/IA_Jarvis em 27/12/2026."
+    "texto": "Ele não usa tags: cada versão entra no CHANGELOG do projeto. Foram 167 entre novembro e dezembro, até a 9.6.7 em 27/12/2026, com pull requests aceitos até o #278. São réguas diferentes, por isso não somo uma na outra.",
+    "fonte": "PatrickCaramico/IA_Jarvis em 27/12/2026: títulos numerados do CHANGELOG.md com data de novembro (161) e dezembro (6) de 2026, e pull requests aceitos."
   },
 
   "linhaDoTempo": [
@@ -76,7 +83,7 @@
       "inicio": "2026-12-26",
       "quando": "26 e 27 de dezembro",
       "titulo": "Três apps em dois dias",
-      "texto": "Vem Girar!, Casa em Dia e Meu 2027 saíram com testes e publicação no GitHub Pages. Dezembro foi, de longe, o mês mais intenso: concentrou {versoesDezembro} das {versoes} versões marcadas do ano.",
+      "texto": "Vem Girar!, Casa em Dia e Meu 2027 saíram com testes e publicação no GitHub Pages. Dezembro foi o mês mais intenso: concentrou {versoesDezembro} das {versoes} versões marcadas do ano.",
       "projetos": ["Girando", "Casa_em_Dia", "Meu_2027"]
     }
   ],

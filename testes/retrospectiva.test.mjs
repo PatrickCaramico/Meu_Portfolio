@@ -9,7 +9,7 @@ const copia = (mudar) => { const d = structuredClone(dados); mudar(d); return d;
 
 test('números: os valores conferidos, cada um com a sua fonte', () => {
   const n = montarNumeros(dados);
-  assert.deepEqual(n.map((x) => [x.id, x.valor]), [['ativos', 14], ['criados', 9], ['versoes', 22]]);
+  assert.deepEqual(n.map((x) => [x.id, x.valor]), [['repositorios', 52], ['ativos', 14], ['criados', 9], ['versoes', 22]]);
   for (const x of n) assert.ok(x.fonte.includes('27/12/2026'), x.id);
 });
 
@@ -27,7 +27,8 @@ test('versões: 22 no ano, 4 em março e 18 em dezembro, com os meses vazios à 
   assert.deepEqual(versoesPorMes(dados).map((m) => m.total), [0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 18]);
 });
 
-test('versões: o IA_Jarvis não entra na soma das tags', () => {
+test('versões: o IA_Jarvis não entra na soma das tags, e a nota mostra a outra régua', () => {
+  assert.match(dados.outraRegua.texto, /167 entre novembro e dezembro/);
   assert.ok(!dados.versoesMarcadas.some((v) => v.projeto === 'IA_Jarvis'));
 });
 
