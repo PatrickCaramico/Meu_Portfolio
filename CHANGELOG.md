@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 4.1.1 (27/12/2026)
+
+- **Retrospectiva 2026:** entram o total de repositórios públicos (52) e as versões do IA_Jarvis entre novembro e dezembro (167), recontados no GitHub.
+
 ## 4.1.0 (27/12/2026)
 
 - **Retrospectiva 2026:** uma página com os números do ano, a linha do tempo, seis projetos e o que cada um ensinou. A entrada fica na página inicial e no menu.
