@@ -1,0 +1,180 @@
+{
+  "ano": 2026,
+  "conferidoEm": "2026-12-27",
+  "titulo": "Meu 2026 em projetos",
+  "resumo": "Em março eu consolidava o básico em PHP e JavaScript. Em dezembro, tinha um assistente pessoal em português e três apps de uso diário que funcionam sem internet.",
+  "endereco": "https://patricksouza-portfolio.netlify.app/retrospectiva-2026/",
+
+  "numeros": [
+    {
+      "id": "ativos",
+      "valor": 14,
+      "rotulo": "projetos com atividade no ano",
+      "detalhe": "Sem contar este portfólio e a página do meu perfil.",
+      "fonte": "API do GitHub em 27/12/2026: repositórios públicos de PatrickCaramico com pushed_at em 2026, menos Meu_Portfolio e PatrickCaramico."
+    },
+    {
+      "id": "criados",
+      "valor": 9,
+      "rotulo": "projetos criados em 2026",
+      "detalhe": "O mais novo é o Meu 2027.",
+      "fonte": "API do GitHub em 27/12/2026: repositórios públicos de PatrickCaramico com created_at em 2026."
+    },
+    {
+      "id": "versoes",
+      "valor": 22,
+      "rotulo": "versões marcadas",
+      "detalhe": "Tags no GitHub, somando sete projetos.",
+      "fonte": "Tags de cada repositório listado em versoesMarcadas, conferidas uma a uma em 27/12/2026."
+    }
+  ],
+
+  "versoesMarcadas": [
+    { "projeto": "Sistema_Orcamento", "nome": "Sistema de Orçamentos", "mes": 3, "quantidade": 1 },
+    { "projeto": "Sistema_Inventario", "nome": "Sistema de Inventário", "mes": 3, "quantidade": 1 },
+    { "projeto": "ClickColor", "nome": "ClickColor", "mes": 3, "quantidade": 1 },
+    { "projeto": "ClickTime_V3", "nome": "ClickTime", "mes": 3, "quantidade": 1 },
+    { "projeto": "Girando", "nome": "Vem Girar!", "mes": 12, "quantidade": 9 },
+    { "projeto": "Casa_em_Dia", "nome": "Casa em Dia", "mes": 12, "quantidade": 8 },
+    { "projeto": "Meu_2027", "nome": "Meu 2027", "mes": 12, "quantidade": 1 }
+  ],
+
+  "semTag": [
+    { "nome": "Site de evento", "de": 4, "ate": 6 },
+    { "nome": "IA_Jarvis", "de": 11, "ate": 12 }
+  ],
+
+  "outraRegua": {
+    "titulo": "O IA_Jarvis fica fora das 22",
+    "texto": "Ele não usa tags: cada versão entra no CHANGELOG do projeto, que chegou à 9.6.7 em 27/12/2026, com pull requests aceitos até o #278. São réguas diferentes, por isso não somo uma na outra.",
+    "fonte": "CHANGELOG.md e pull requests de PatrickCaramico/IA_Jarvis em 27/12/2026."
+  },
+
+  "linhaDoTempo": [
+    {
+      "inicio": "2026-03",
+      "quando": "Março",
+      "titulo": "O básico, bem feito",
+      "texto": "Dois sistemas em PHP, um de inventário e um de orçamentos, e versões novas do ClickTime (V3.1) e do ClickColor (V1.2). Foi a fase de consolidar.",
+      "projetos": ["Sistema_Inventario"]
+    },
+    {
+      "inicio": "2026-04",
+      "quando": "Abril a junho",
+      "titulo": "Um site de evento",
+      "texto": "Feito em Vite e TypeScript, com contagem regressiva e confirmação de presença direto em uma planilha.",
+      "projetos": []
+    },
+    {
+      "inicio": "2026-11-09",
+      "quando": "9 de novembro",
+      "titulo": "O IA_Jarvis chega ao GitHub",
+      "texto": "Um assistente pessoal em português que roda no meu PC. O ritmo acelerou até a versão 9.6.7, em dezembro.",
+      "projetos": ["IA_Jarvis"]
+    },
+    {
+      "inicio": "2026-12-26",
+      "quando": "26 e 27 de dezembro",
+      "titulo": "Três apps em dois dias",
+      "texto": "Vem Girar!, Casa em Dia e Meu 2027 saíram com testes e publicação no GitHub Pages. Dezembro foi, de longe, o mês mais intenso: concentrou {versoesDezembro} das {versoes} versões marcadas do ano.",
+      "projetos": ["Girando", "Casa_em_Dia", "Meu_2027"]
+    }
+  ],
+
+  "projetos": [
+    {
+      "id": "IA_Jarvis",
+      "nome": "IA_Jarvis",
+      "resolve": "Assistente pessoal em português, com voz, tarefas, agenda e automações. Os dados ficam no PC.",
+      "periodo": "Desde 09/11/2026, hoje na 9.6.7",
+      "stack": ["Python", "JavaScript"],
+      "demo": "https://projeto-jarvis-ia.netlify.app/app",
+      "capa": { "arquivo": "ia-jarvis-app.webp", "alt": "Tela de abertura do JARVIS, com um núcleo ciano sobre uma planta azul e o botão de ligar" },
+      "aprendizado": "Privacidade como arquitetura: decidir o que nunca sai do PC antes de decidir o que a IA responde."
+    },
+    {
+      "id": "Girando",
+      "nome": "Vem Girar!",
+      "resolve": "Roleta para decidir o filme ou o jogo da vez, com três listas independentes. Funciona sem internet.",
+      "periodo": "Da v1.0.0 à v2.2.4, em 26/12/2026",
+      "stack": ["HTML", "CSS", "JavaScript", "PWA"],
+      "demo": "https://patrickcaramico.github.io/Girando/",
+      "capa": { "arquivo": "vem-girar.webp", "alt": "Roleta colorida de jogos de tabuleiro no Vem Girar!" },
+      "aprendizado": "Lançar pequeno e iterar no mesmo dia com uso real vale mais que planejar a versão perfeita."
+    },
+    {
+      "id": "Casa_em_Dia",
+      "nome": "Casa em Dia",
+      "resolve": "Quadro de tarefas da casa, dividido pela disponibilidade real de cada pessoa. Funciona sem internet.",
+      "periodo": "Da v1.0.0 à v1.6.0, em 27/12/2026",
+      "stack": ["HTML", "CSS", "JavaScript", "PWA"],
+      "demo": "https://patrickcaramico.github.io/Casa_em_Dia/",
+      "capa": { "arquivo": "casa-em-dia.webp", "alt": "Tela Hoje do Casa em Dia: uma casa ilustrada com janelas acesas e duas de cinco tarefas feitas" },
+      "aprendizado": "Regra de negócio boa nasce de um incômodo real: quem tem tempo faz, e o app compensa depois."
+    },
+    {
+      "id": "Meu_2027",
+      "nome": "Meu 2027",
+      "resolve": "Painel de objetivos do ano, com modo recuperação para quando uma sequência fura. Funciona sem internet.",
+      "periodo": "v1.0.0, em 27/12/2026",
+      "stack": ["HTML", "CSS", "JavaScript", "PWA"],
+      "demo": "https://patrickcaramico.github.io/Meu_2027/",
+      "capa": { "arquivo": "meu-2027.webp", "alt": "Tela Hoje do Meu 2027, com o anel do ano e a rota de volta" },
+      "aprendizado": "Sequência que pune faz desistir; rota de volta faz continuar."
+    },
+    {
+      "id": "Sistema_Inventario",
+      "nome": "Sistema de Inventário",
+      "resolve": "Controle de estoque com perfis de acesso, painel de indicadores e auditoria.",
+      "periodo": "Março de 2026",
+      "stack": ["PHP", "MySQL", "JavaScript"],
+      "demo": null,
+      "capa": { "arquivo": "inventario.webp", "alt": "Painel de estoque com totais, itens em falta e auditoria de ações" },
+      "aprendizado": "Auditoria e permissão não são enfeite: são o que torna um sistema confiável para outra pessoa usar."
+    },
+    {
+      "id": "FocoWave",
+      "nome": "FocoWave",
+      "resolve": "Timer Pomodoro com sons de fundo, meta semanal e gráfico de constância.",
+      "periodo": "De 2025, seguiu evoluindo em 2026",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "demo": "https://focowaves.netlify.app/",
+      "capa": { "arquivo": "focowave.webp", "alt": "Timer do FocoWave com botões de iniciar, pular e reiniciar" },
+      "aprendizado": "Manter um projeto vivo por mais de um ano ensina mais que começar dez novos."
+    }
+  ],
+
+  "mudancas": [
+    {
+      "titulo": "Começo pelos limites dos dados",
+      "texto": "No assistente, a primeira decisão foi o que fica no PC. Nos apps de dezembro, segui a mesma linha: abrem sem conta e funcionam sem internet.",
+      "projetos": ["IA_Jarvis", "Casa_em_Dia", "Meu_2027"]
+    },
+    {
+      "titulo": "Publico antes e corrijo rápido",
+      "texto": "O Vem Girar! foi da v1.0.0 à v2.2.4 no mesmo dia. Foram nove versões pequenas, uma puxando a outra, em vez de um lançamento perfeito.",
+      "projetos": ["Girando"]
+    },
+    {
+      "titulo": "Escrevo regras que cabem na vida real",
+      "texto": "Dividir tarefas pela disponibilidade e oferecer um caminho de volta a quem furou são decisões de produto que viraram código.",
+      "projetos": ["Casa_em_Dia", "Meu_2027"]
+    },
+    {
+      "titulo": "Penso em quem usa depois de mim",
+      "texto": "Perfis de acesso e registro de cada mudança no inventário me fizeram projetar para outras pessoas, e não só para mim.",
+      "projetos": ["Sistema_Inventario"]
+    },
+    {
+      "titulo": "Escolho a linguagem pelo problema",
+      "texto": "JavaScript esteve na maioria dos projetos. Python entrou no assistente, PHP com MySQL no inventário e TypeScript no site de evento.",
+      "projetos": ["IA_Jarvis", "Sistema_Inventario"]
+    }
+  ],
+
+  "fechamento": {
+    "titulo": "2027 já tem painel",
+    "texto": "Terminei o ano criando o lugar onde vou acompanhar o próximo. No Meu 2027, um objetivo que fura não volta a zero: ganha uma rota de volta.",
+    "projeto": "Meu_2027"
+  }
+}
